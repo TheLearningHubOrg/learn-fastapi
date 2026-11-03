@@ -1,0 +1,6 @@
+# Test and lint tools (not installed in the Docker image).
+-r requirements.txt
+# Starlette's TestClient prefers httpx2; plain httpx now triggers a deprecation warning.
+httpx2==2.16.0
+pytest==9.2.0
+ruff==0.17.3
